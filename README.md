@@ -1,29 +1,32 @@
-<h1 align="center">Hi there! 👋 I'm Anitha</h1>
+# Anitha Selvaraj
 
-<p align="center">
-  <img src="girl-coding.svg" width="600" alt="Girl coding at her desk"/>
-</p>
+**Java Backend Developer · Open to backend and full-stack roles in Chennai**
 
-## About Me 🌟
-I'm a Java developer focused on building efficient and reliable solutions.
-I'm exploring Spring Boot, Spring Security with JWT and JDBC, and improving
-my skills by building projects. I enjoy learning and working with teams.
+I build REST APIs with Java and Spring Boot and connect them to Angular applications. I have six months of software development internship experience. I enjoy working on problems like keeping a service queue in order and controlling who can access an API.
 
-## Technologies & Skills 🛠️
-- **Backend**: Java, JDBC, Spring Boot, Spring Security (JWT)
-- **Frontend**: HTML, CSS, Angular
-- **Database**: MySQL
-- **Tools**: Git, GitHub, Maven, Postman, VS Code
+## Featured projects
 
-## Interests 🤝
-- Passionate about learning and exploring new technologies.
-- Open to engaging in technical discussions and knowledge sharing.
+### [Token Management System](https://github.com/AnithaRS/Token-Management-System-App)
 
-## Contact 📫
-Feel free to reach out to me via:
-- Email: anitha200421@gmail.com
-- Phone Number: +91 7339491996
+Patients request a token, staff call the next person from an admin panel, and a shared screen shows which token each counter is serving. The project README includes setup instructions for the backend and Angular frontend.
 
----
+### SupportMind AI Chatbot
 
-![Tech icons](https://skillicons.dev/icons?i=java,spring,hibernate,mysql,maven,postman,git,github,vscode,eclipse)
+An AI chatbot for customer support that lets users ask questions in a conversation.
+
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Backend | Java, Spring Boot, REST APIs, Spring Security, JWT |
+| Data | SQL, MySQL, Hibernate, JDBC |
+| Frontend | Angular, HTML, CSS |
+| Tools | Git, GitHub, Maven, Postman, VS Code |
+
+Explore my [Spring JWT project](https://github.com/AnithaRS/springjwt) and [JDBC exercises](https://github.com/AnithaRS/JDBC-practices).
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/anithajavadeveloper/) · [Email](mailto:anitha200421@gmail.com)
+
+<p align="center"><img src="girl-coding.svg" width="300" alt="Developer coding at her desk" /></p>
